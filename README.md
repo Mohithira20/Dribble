@@ -343,7 +343,8 @@ Publish the website in the LocalHost.
 ```
 
 ## OUTPUT:
-c:\Users\acer\AppData\Local\Packages\MicrosoftWindows.Client.Core_cw5n1h2txyewy\TempState\ScreenClip\{412EFF81-410C-434D-B07A-BBD699A98322}.png
+
+<img width="1866" height="882" alt="Screenshot 2026-12-07 201239" src="https://github.com/user-attachments/assets/04db287b-8bde-4911-a793-d970deb3e096" />
 
 ## RESULT:
 The Project for responsive web design using Bootstrap is completed successfully.
