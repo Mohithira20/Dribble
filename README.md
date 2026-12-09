@@ -141,7 +141,7 @@ Publish the website in the LocalHost.
         </h2>
 
         <h5>
-            STUDENT NAME - ROLL NO.
+            STUDENT NAME: MOHITHIRA.B.J(ROLL NO.26000321)
         </h5>
 
         <p class="mb-0">
@@ -343,8 +343,8 @@ Publish the website in the LocalHost.
 ```
 
 ## OUTPUT:
+<img width="1600" height="903" alt="image" src="https://github.com/user-attachments/assets/425d854e-f26b-4167-b2d8-1f2e11d8a40c" />
 
-<img width="1866" height="882" alt="Screenshot 2026-12-07 201239" src="https://github.com/user-attachments/assets/04db287b-8bde-4911-a793-d970deb3e096" />
 
 ## RESULT:
 The Project for responsive web design using Bootstrap is completed successfully.
