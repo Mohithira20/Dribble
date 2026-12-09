@@ -344,6 +344,7 @@ Publish the website in the LocalHost.
 
 ## OUTPUT:
 <img width="1600" height="903" alt="image" src="https://github.com/user-attachments/assets/425d854e-f26b-4167-b2d8-1f2e11d8a40c" />
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-09 at 8 46 25 AM" src="https://github.com/user-attachments/assets/d5294589-b71a-41d0-b256-cb09c0b18c87" />
 
 
 ## RESULT:
